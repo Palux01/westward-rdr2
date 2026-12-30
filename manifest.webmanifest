@@ -1,0 +1,14 @@
+{
+  "name": "Westward — RDR2 Companion",
+  "short_name": "Westward",
+  "description": "Dein deutscher Red Dead Redemption 2 Companion.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111712",
+  "theme_color": "#171d17",
+  "lang": "de",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
